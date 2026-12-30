@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Registration</h1>
+        <p class="intro">Enter the student's information below.</p>
+
+        <form id="studentForm">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter full name" required>
+
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" placeholder="Example: 1234/17"
+                   maxlength="7" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter email address" required>
+
+            <label for="department">Department</label>
+            <select id="department" required>
+                <option value="">Select department</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="Information Systems">Information Systems</option>
+                <option value="Software Engineering">Software Engineering</option>
+            </select>
+
+            <button type="submit">Register Student</button>
+            <p id="message" aria-live="polite"></p>
+        </form>
+
+        <div class="list-heading">
+            <h2>Registered Students</h2>
+            <button type="button" id="exportButton" class="export-button">Export CSV</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Student ID</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                </tr>
+            </thead>
+            <tbody id="studentList">
+                <!-- Registered students appear here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
